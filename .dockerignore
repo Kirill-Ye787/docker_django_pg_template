@@ -1,0 +1,16 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.Python
+venv
+.venv
+env
+.envrc
+.mypy_cache
+.pytest_cache
+.DS_Store
+.idea
+.vscode
+staticfiles
